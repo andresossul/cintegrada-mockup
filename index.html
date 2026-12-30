@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Cintegrada | Hacemos que el cambio ocurra en las personas</title>
+<meta name="description" content="Formación, consultoría y coaching para empresas chilenas. Diagnostica tu empresa en 2 minutos.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/isotipo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div id="pagina">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="nav" id="nav">
+    <div class="ancho">
+      <a class="logo" href="index.html" aria-label="Cintegrada, ir al inicio"><img src="assets/logo-color.png" width="900" height="367" alt="Cintegrada"><img class="logo-b" src="assets/logo-blanco.png" width="900" height="367" alt="" aria-hidden="true"></a>
+      <nav id="menu" aria-label="Principal">
+        <a href="servicios.html">Qué hacemos</a>
+        <a href="metodo.html">Cómo trabajamos</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="equipo.html">Equipo</a>
+        <a href="blog.html">Blog</a>
+        <a href="#agenda">Contacto</a>
+      </nav>
+      <button class="btn btn-nav" id="btnNav" data-diagnostico><span class="largo">Diagnóstico de 2 minutos</span><span class="corto">Diagnóstico</span></button>
+      <button class="abre-menu" id="abreMenu" aria-expanded="false" aria-controls="menu" aria-label="Menú"><i aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada clara: la cinta se enrolla en «C» alrededor de una foto real de taller -->
+    <section class="portada" id="inicio">
+      <div class="escena" id="escena">
+        <canvas id="curva" aria-hidden="true"></canvas>
+        <div class="foto" id="foto"><img src="assets/hero-nueva-grande.jpg" width="1400" height="1400" fetchpriority="high" alt="Facilitador de Cintegrada lanza una pelota azul a un grupo de participantes durante un taller"></div>
+        <div class="foto sat" id="satA"><img src="assets/hero-nueva-chica-1.jpg" width="900" height="900" alt="Participantes de pie, atentos, durante una actividad del taller"></div>
+        <div class="foto sat" id="satB"><img src="assets/hero-nueva-chica-2.jpg" width="900" height="900" alt="Participantes sonriendo en una dinámica grupal"></div>
+        <div class="copy" id="copy">
+          <h1 data-titular>Hacemos que el cambio de tu empresa ocurra en las <span class="trazo">personas<svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true"><path id="trazo" pathLength="1" d="M2 10C62 3 118 13 176 7s84-3 122 1"/></svg></span></h1>
+          <p>Formación, consultoría y coaching. Trabajamos junto a las personas que harán posible el cambio.</p>
+          <div class="acciones">
+            <button class="btn" data-diagnostico><span>Diagnostica tu empresa en 2 minutos</span></button>
+            <a class="enlace" href="#agenda">Agendar 20 minutos</a>
+          </div>
+        </div>
+      </div>
+      <div class="prueba">
+        <div class="ancho">
+          <p class="cifra"><b>+<span data-cuenta>25</span></b><span>años junto a<br>organizaciones</span></p>
+          <p class="cifra"><b>+<span data-cuenta>35</span></b><span>empresas<br>líderes</span></p>
+          <div class="cinta-logos" role="group" aria-label="Algunos clientes"><ul id="marquesina"><li><img src="assets/clientes/c01.png" alt="Microsoft"></li><li><img src="assets/clientes/c02.png" alt="bbosch"></li><li><img src="assets/clientes/c03.png" alt="Enel"></li><li><img src="assets/clientes/c04.png" alt="Engie"></li><li><img src="assets/clientes/c07.png" alt="Merck"></li><li><img src="assets/clientes/c12.png" alt="Soprole"></li><li><img src="assets/clientes/c13.png" alt="Falabella"></li><li><img src="assets/clientes/c14.png" alt="Toyota"></li><li><img src="assets/clientes/c16.png" alt="BancoEstado"></li><li><img src="assets/clientes/c18.png" alt="Klap"></li><li><img src="assets/clientes/c23.png" alt="Henkel"></li><li><img src="assets/clientes/c32.png" alt="Johnson &amp; Johnson"></li></ul></div>
+          <a class="baja-a" href="#servicios" aria-label="Bajar a Qué hacemos"><i aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Qué hacemos: tres líneas, el detalle se abre con un clic -->
+    <section class="servicios osc" id="servicios">
+      <div class="ancho">
+        <h2 data-titular>Transformamos organizaciones desarrollando el potencial de las personas</h2>
+        <ul class="lineas">
+        <li class="pliegue" data-entra style="--i:0">
+          <h3>Programas de Formación</h3>
+          <p>Diseñamos experiencias de aprendizaje a medida para desarrollar las capacidades que personas, líderes y equipos necesitan.</p>
+          <button class="mas" data-pliegue aria-expanded="false" aria-controls="serv-0"><span>Ver qué incluye</span><i aria-hidden="true"></i></button>
+          <div class="panel" id="serv-0"><div><div class="det"><ul class="lista"><li>Digitalización y habilidades para el futuro</li><li>Formación de formadores y mentoring</li><li>Diseño estratégico y habilidades comerciales</li><li>Habilidades colaborativas e integración</li></ul><p class="nota">En formato presencial, virtual o híbrido.</p><a class="ver" href="servicios.html#formacion">Ver detalle<span class="oculto"> de Programas de Formación</span></a></div></div></div>
+        </li>
+        <li class="pliegue" data-entra style="--i:1">
+          <h3>Consultoría Organizacional</h3>
+          <p>Acompañamos a comprender los desafíos y a diseñar soluciones que conecten estrategia, personas y cultura.</p>
+          <button class="mas" data-pliegue aria-expanded="false" aria-controls="serv-1"><span>Ver qué incluye</span><i aria-hidden="true"></i></button>
+          <div class="panel" id="serv-1"><div><div class="det"><ul class="lista"><li>Diagnóstico organizacional y cultural</li><li>Gestión del cambio</li><li>Estudios de clima</li><li>Planificación estratégica</li><li>Evaluación de desempeño</li></ul><a class="ver" href="servicios.html#consultoria">Ver detalle<span class="oculto"> de Consultoría Organizacional</span></a></div></div></div>
+        </li>
+        <li class="pliegue" data-entra style="--i:2">
+          <h3>Coaching Ejecutivo</h3>
+          <p>Acompañamos a líderes y equipos ejecutivos a transformar sus desafíos en nuevas conductas y resultados.</p>
+          <button class="mas" data-pliegue aria-expanded="false" aria-controls="serv-2"><span>Ver qué incluye</span><i aria-hidden="true"></i></button>
+          <div class="panel" id="serv-2"><div><div class="det"><ul class="lista"><li>Llegada a un nuevo cargo</li><li>Cambios organizacionales</li><li>Sucesión y alto potencial</li><li>Gestión de equipos</li></ul><p class="nota">En sesiones individuales, con seguimiento y evaluación.</p><a class="ver" href="servicios.html#coaching">Ver detalle<span class="oculto"> de Coaching Ejecutivo</span></a></div></div></div>
+        </li>
+        </ul>
+        <a class="ver ver-sec" href="servicios.html">Ver todos los servicios</a>
+      </div>
+      <i class="hz" aria-hidden="true"></i>
+    </section>
+
+    <!-- Método: la pantalla se detiene mientras el punto recorre los cinco pasos; solo se abre el paso donde está -->
+    <section class="metodo" id="metodo">
+      <div class="ancho">
+        <div class="met-izq">
+          <h2 data-titular>Cómo trabajamos</h2>
+          <p>Escuchamos antes de proponer. Al terminar, el conocimiento y las capacidades quedan dentro de tu empresa.</p>
+          <a class="ver" href="metodo.html">Ver el método completo</a>
+          <div class="sello" id="sello" aria-hidden="true" hidden><canvas></canvas><b>1</b></div>
+        </div>
+        <ol class="pasos" id="pasosMetodo">
+          <li class="abierto"><i aria-hidden="true">1</i><h3>Comprendemos</h3><div class="panel" id="paso-1"><div><p>Escuchamos a la organización y levantamos la información que permite entender el desafío.</p><a class="ver" href="metodo.html#paso-1">Ver este paso<span class="oculto">: Comprendemos</span></a></div></div></li>
+          <li class="abierto"><i aria-hidden="true">2</i><h3>Diagnosticamos</h3><div class="panel" id="paso-2"><div><p>Identificamos fortalezas, brechas y patrones que pueden estar influyendo en los resultados.</p><a class="ver" href="metodo.html#paso-2">Ver este paso<span class="oculto">: Diagnosticamos</span></a></div></div></li>
+          <li class="abierto"><i aria-hidden="true">3</i><h3>Diseñamos</h3><div class="panel" id="paso-3"><div><p>Construimos contigo una estrategia de intervención adaptada a tu realidad.</p><a class="ver" href="metodo.html#paso-3">Ver este paso<span class="oculto">: Diseñamos</span></a></div></div></li>
+          <li class="abierto"><i aria-hidden="true">4</i><h3>Implementamos</h3><div class="panel" id="paso-4"><div><p>Acompañamos la ejecución junto a tus líderes y equipos.</p><a class="ver" href="metodo.html#paso-4">Ver este paso<span class="oculto">: Implementamos</span></a></div></div></li>
+          <li class="abierto"><i aria-hidden="true">5</i><h3>Medimos</h3><div class="panel" id="paso-5"><div><p>Evaluamos avances, aprendizajes e impacto para ajustar y fortalecer los resultados.</p><a class="ver" href="metodo.html#paso-5">Ver este paso<span class="oculto">: Medimos</span></a></div></div></li>
+          <li class="via" id="via" role="presentation" aria-hidden="true"><i></i><b></b></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Temas: cada fila lleva al diagnóstico con ese tema ya elegido -->
+    <section class="temas osc" id="temas">
+      <div class="ancho">
+        <h2 data-titular>¿Dónde se está trabando tu empresa?</h2>
+        <ul class="filas" id="filas" data-grupo data-ve></ul>
+      </div>
+      <svg class="arco" id="arcoTemas" viewBox="0 0 100 100" aria-hidden="true"><path d="M0 6A94 94 0 0 1 94 100" pathLength="1"/></svg>
+      <i class="hz" aria-hidden="true"></i>
+    </section>
+
+    <!-- Clientes y testimonio -->
+    <section class="clientes" id="clientes">
+      <div class="ancho">
+        <h2 data-titular>Empresas que han trabajado con nosotros</h2>
+        <ul class="logos" data-ve>
+        <li style="--i:0"><img src="assets/clientes/c01.png" alt="Microsoft"></li>
+        <li style="--i:1"><img src="assets/clientes/c02.png" alt="bbosch"></li>
+        <li style="--i:2"><img src="assets/clientes/c03.png" alt="Enel"></li>
+        <li style="--i:3"><img src="assets/clientes/c04.png" alt="Engie"></li>
+        <li style="--i:4"><img src="assets/clientes/c07.png" alt="Merck"></li>
+        <li style="--i:5"><img src="assets/clientes/c12.png" alt="Soprole"></li>
+        <li style="--i:6"><img src="assets/clientes/c13.png" alt="Falabella"></li>
+        <li style="--i:7"><img src="assets/clientes/c14.png" alt="Toyota"></li>
+        <li style="--i:8"><img src="assets/clientes/c16.png" alt="BancoEstado"></li>
+        <li style="--i:9"><img src="assets/clientes/c18.png" alt="Klap"></li>
+        <li style="--i:10"><img src="assets/clientes/c23.png" alt="Henkel"></li>
+        <li style="--i:11"><img src="assets/clientes/c32.png" alt="Johnson &amp; Johnson"></li>
+        </ul>
+        <figure class="voz" id="voz">
+          <div class="voz-foto">
+            <svg class="voz-arco" viewBox="0 0 500 500" aria-hidden="true"><defs><linearGradient id="gradC"><stop stop-color="#A80F5C"/><stop offset=".33" stop-color="#E0405A"/><stop offset=".66" stop-color="#F08A3C"/><stop offset="1" stop-color="#F9D52B"/></linearGradient></defs><path d="M-28 500V260A288 288 0 0 1 260 -28H500" pathLength="1"/></svg>
+            <div class="voz-img"><img src="assets/hero-nueva-chica-1.jpg" width="900" height="900" alt="Equipo de pie, en círculo, durante un taller de Cintegrada" loading="lazy"></div>
+          </div>
+          <div class="voz-txt">
+            <blockquote>«Fue una experiencia realmente única, se convirtieron en parte del equipo y sacaron lo mejor de cada uno.»</blockquote>
+            <figcaption><strong>María Ignacia De la Barra</strong>Gerenta de R.R.H.H., <b>Google</b></figcaption>
+            <a class="ver" href="clientes.html">Ver clientes y casos</a>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Equipo -->
+    <section class="equipo osc" id="equipo">
+      <div class="ancho">
+        <div class="eq-tit">
+          <div>
+            <h2 data-titular>¿Quiénes estarán en la sala contigo?</h2>
+            <p>Un equipo de 15 personas que une psicología, ingeniería, coaching y comunicaciones.</p>
+          </div>
+        </div>
+      </div>
+        <div class="ruedo" id="ruedo" data-ve role="group" aria-label="Integrantes de Cintegrada">
+        <ul>
+          <li style="--i:0"><a href="equipo.html#jose-pablo-ossul" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/jose-pablo-ossul.jpg" width="560" height="560" alt="" draggable="false"></div><strong>José Pablo Ossul</strong><span>Director ejecutivo y coach ejecutivo</span></a></li>
+          <li style="--i:1"><a href="equipo.html#fernando-pablos" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/fernando-pablos.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Fernando Pablos</strong><span>Ingeniero civil industrial y coach ontológico</span></a></li>
+          <li style="--i:2"><a href="equipo.html#paula-bulnes-zanartu" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/paula-bulnes-zanartu.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Paula Bulnes Zañartu</strong><span>Psicóloga y coach</span></a></li>
+          <li style="--i:3"><a href="equipo.html#heinz-hunter" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/heinz-hunter.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Heinz Hunter</strong><span>Ingeniero eléctrico y coach ontológico</span></a></li>
+          <li style="--i:4"><a href="equipo.html#bernardita-saenz" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/bernardita-saenz.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Bernardita Saenz</strong><span>Ingeniera civil industrial y coach</span></a></li>
+          <li style="--i:5"><a href="equipo.html#nicolas-herrera" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/nicolas-herrera.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Nicolás Herrera</strong><span>Psicólogo organizacional</span></a></li>
+          <li style="--i:6"><a href="equipo.html#juan-ignacio-merino" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/juan-ignacio-merino.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Juan Ignacio Merino</strong><span>Psicólogo organizacional, gestión del cambio</span></a></li>
+          <li style="--i:7"><a href="equipo.html#priscilla-moraga" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/priscilla-moraga.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Priscilla Moraga</strong><span>Asistente de gerencia</span></a></li>
+          <li style="--i:8"><a href="equipo.html#carmen-parraguez" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/carmen-parraguez.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Carmen Parraguez</strong><span>Psicóloga organizacional</span></a></li>
+          <li style="--i:8"><a href="equipo.html#sebastian-varela" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/sebastian-varela.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Sebastián Varela</strong><span>Ingeniero civil industrial e informático</span></a></li>
+          <li style="--i:8"><a href="equipo.html#nicole-pizarro" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/nicole-pizarro.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Nicole Pizarro</strong><span>Psicóloga organizacional y coach</span></a></li>
+          <li style="--i:8"><a href="equipo.html#pamela-canepa" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/pamela-canepa.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Pamela Cánepa</strong><span>Psicóloga y coach</span></a></li>
+          <li style="--i:8"><a href="equipo.html#marcela-corbalan" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/marcela-corbalan.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Marcela Corbalán</strong><span>Profesora de Biología</span></a></li>
+          <li style="--i:8"><a href="equipo.html#andres-munoz" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/andres-munoz.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Andrés Muñoz</strong><span>Coach ejecutivo</span></a></li>
+          <li style="--i:8"><a href="equipo.html#valentina-morales" draggable="false"><div class="cara"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.6" pathLength="360"/></svg><img src="assets/equipo/valentina-morales.jpg" width="560" height="560" alt="" draggable="false"></div><strong>Valentina Morales</strong><span>Periodista</span></a></li>
+        </ul>
+        </div>
+      <div class="ancho"><div class="riel" id="riel" role="slider" tabindex="0" aria-label="Recorrer el equipo" aria-valuemin="1" aria-valuemax="15" aria-valuenow="1"><div><i></i><i></i></div></div><a class="ver ver-eq" href="equipo.html">Conocer al equipo</a></div>
+      <i class="hz" aria-hidden="true"></i>
+    </section>
+
+    <!-- Blog: los tres artículos más recientes de js/articulos.js -->
+    <section class="blog-ini" id="blog">
+      <div class="ancho">
+        <h2 data-titular>Lo que aprendemos trabajando con equipos</h2>
+        <div class="ini-notas" id="iniNotas"></div>
+        <a class="ver ver-sec" href="blog.html">Ver todos los artículos</a>
+      </div>
+    </section>
+
+    <!-- Preguntas -->
+    <section class="preguntas" id="preguntas">
+      <div class="ancho">
+        <h2 data-titular>Preguntas frecuentes</h2>
+        <ul class="faq" data-grupo data-ve>
+        <li class="pliegue" style="--i:0"><h3><button class="fila" data-pliegue aria-expanded="false" aria-controls="faq-0"><span>¿Los programas se pueden personalizar?</span><i aria-hidden="true"></i></button></h3>
+            <div class="panel" id="faq-0"><div><div class="det"><p>Sí. Se diseñan según el contexto, la estrategia, la cultura y el perfil de quienes participan.</p></div></div></div></li>
+        <li class="pliegue" style="--i:1"><h3><button class="fila" data-pliegue aria-expanded="false" aria-controls="faq-1"><span>¿Pueden ser online?</span><i aria-hidden="true"></i></button></h3>
+            <div class="panel" id="faq-1"><div><div class="det"><p>Sí, en modalidad presencial, virtual o híbrida. Cuando es posible, recomendamos la presencial.</p></div></div></div></li>
+        <li class="pliegue" style="--i:2"><h3><button class="fila" data-pliegue aria-expanded="false" aria-controls="faq-2"><span>¿Cuánto dura un proceso de coaching?</span><i aria-hidden="true"></i></button></h3>
+            <div class="panel" id="faq-2"><div><div class="det"><p>Depende de los objetivos. Se organiza en sesiones, con momentos de aplicación y seguimiento entre ellas.</p></div></div></div></li>
+        <li class="pliegue" style="--i:3"><h3><button class="fila" data-pliegue aria-expanded="false" aria-controls="faq-3"><span>¿Cómo se miden los resultados?</span><i aria-hidden="true"></i></button></h3>
+            <div class="panel" id="faq-3"><div><div class="det"><p>Desde el inicio definimos los objetivos y las conductas esperadas, y evaluamos el avance contra ellos.</p></div></div></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Cierre: el diagnóstico parte aquí. La «C» marca el avance y las opciones abren la pregunta 2 -->
+    <section class="remate osc" id="remate">
+      <i class="luz" id="luz" aria-hidden="true"></i>
+      <canvas id="curvaFin" aria-hidden="true"></canvas>
+      <div class="ancho">
+        <h2 data-titular>En 2 minutos sabes por dónde partir</h2>
+        <p>Cinco preguntas y una lectura del momento en que está tu empresa.</p>
+        <div class="arranque">
+          <div class="anillo" id="anillo"><div data-entra><span>Pregunta 1 de 5</span><h3 id="primera"></h3></div></div>
+          <ul class="elige" id="elige" aria-labelledby="primera"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie osc" id="agenda">
+    <div class="ancho">
+      <h2>Agenda 20 minutos con nosotros</h2>
+      <address>
+        <a href="tel:+56223345889">(+56 2) 2334 58 89</a>
+        <a href="mailto:contacto@cintegrada.cl">contacto@cintegrada.cl</a>
+      </address>
+      <p>Sta. Magdalena 75, of. 906<br>Providencia, Santiago</p>
+      <div class="redes">
+        <a href="https://www.linkedin.com/company/consultor%C3%ADa-integrada" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/cintegrada.cl/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- Diagnóstico -->
+<div class="diag" id="diag" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Diagnóstico de tu empresa" hidden>
+  <div id="pasos"></div>
+  <canvas id="linea" aria-hidden="true"></canvas>
+  <div class="oculto" id="progreso" role="progressbar" aria-label="Avance del diagnóstico" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+</div>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/contenido.js"></script>
+<script src="js/articulos.js"></script>
+<script src="js/curva.js"></script>
+<script src="js/portada.js"></script>
+<script src="js/diagnostico.js"></script>
+</body>
+</html>

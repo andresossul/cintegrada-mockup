@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Artículo | Cintegrada</title>
+<meta name="description" content="Artículo del blog de Consultoría Integrada.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="assets/isotipo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Poppins:ital,wght@0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="stylesheet" href="css/paginas.css">
+</head>
+<body class="interior ">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gradC"><stop stop-color="#A80F5C"/><stop offset=".33" stop-color="#E0405A"/><stop offset=".66" stop-color="#F08A3C"/><stop offset="1" stop-color="#F9D52B"/></linearGradient></defs></svg>
+<div id="pagina">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="nav" id="nav">
+    <div class="ancho">
+      <a class="logo" href="index.html" aria-label="Cintegrada, ir al inicio"><img src="assets/logo-color.png" width="900" height="367" alt="Cintegrada"><img class="logo-b" src="assets/logo-blanco.png" width="900" height="367" alt="" aria-hidden="true"></a>
+      <nav id="menu" aria-label="Principal">
+        <a href="servicios.html">Qué hacemos</a>
+        <a href="metodo.html">Cómo trabajamos</a>
+        <a href="clientes.html">Clientes</a>
+        <a href="equipo.html">Equipo</a>
+        <a href="blog.html" aria-current="page">Blog</a>
+        <a href="#agenda">Contacto</a>
+      </nav>
+      <button class="btn btn-nav" id="btnNav" data-diagnostico><span class="largo">Diagnóstico de 2 minutos</span><span class="corto">Diagnóstico</span></button>
+      <button class="abre-menu" id="abreMenu" aria-expanded="false" aria-controls="menu" aria-label="Menú"><i aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <article id="articulo"><noscript><p class="ancho" style="padding-top:140px">Este artículo necesita JavaScript. También puedes leerlo en <a href="https://cintegrada.cl/blog/">cintegrada.cl/blog</a>.</p></noscript></article>
+    <section class="p-rel" id="relacionados" hidden><div class="ancho">
+      <h2 data-titular>Sigue leyendo</h2>
+      <ul class="tarjetas"></ul>
+      <a class="ir" href="blog.html">Todos los artículos</a>
+    </div></section>
+    <section class="remate osc" id="remate">
+      <i class="luz" id="luz" aria-hidden="true"></i>
+      <canvas id="curvaFin" aria-hidden="true"></canvas>
+      <div class="ancho">
+        <h2 data-titular>En 2 minutos sabes por dónde partir</h2>
+        <p>Cinco preguntas y una lectura del momento en que está tu empresa.</p>
+        <div class="arranque">
+          <div class="anillo" id="anillo"><div data-entra><span>Pregunta 1 de 5</span><h3 id="primera"></h3></div></div>
+          <ul class="elige" id="elige" aria-labelledby="primera"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie osc" id="agenda">
+    <div class="ancho">
+      <h2>Agenda 20 minutos con nosotros</h2>
+      <address>
+        <a href="tel:+56223345889">(+56 2) 2334 58 89</a>
+        <a href="mailto:contacto@cintegrada.cl">contacto@cintegrada.cl</a>
+      </address>
+      <p>Sta. Magdalena 75, of. 906<br>Providencia, Santiago</p>
+      <div class="redes">
+        <a href="https://www.linkedin.com/company/consultor%C3%ADa-integrada" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/cintegrada.cl/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="diag" id="diag" data-lenis-prevent role="dialog" aria-modal="true" aria-label="Diagnóstico de tu empresa" hidden>
+  <div id="pasos"></div>
+  <canvas id="linea" aria-hidden="true"></canvas>
+  <div class="oculto" id="progreso" role="progressbar" aria-label="Avance del diagnóstico" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+</div>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/contenido.js"></script>
+<script src="js/curva.js"></script>
+<script src="js/articulos.js"></script>
+<script src="js/paginas.js"></script>
+<script src="js/diagnostico.js"></script>
+</body>
+</html>
